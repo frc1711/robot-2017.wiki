@@ -1,18 +1,15 @@
 ## What we're doing
 This year, we have decided to run vision tracking on our robot in an effort to score more goals with less user error. We are doing it on a Raspberry Pi in order to lessen the processing load on the RoboRIO. Currently, our camera is an Axis M1013 camera.
 ## Python
-You need python for this, therefore you need python on your development computer. I use a Macbook Pro, running OS X 10.11.6. To install python, I used homebrew. You don't have to do that, but it allows you to manage things nicely. I already had homebrew because I used it for something else once (I think it was a Ruby project but don't quote me on that). Most people do not have homebrew because it is something that only computer nerds use. If you are on this page, you are a computer nerd, so you can install homebrew. This is how you do that.
-### Homebrew
-This is a Mac thing.
+You need python for this, therefore you need python on your development computer. I use a Macbook Pro, running OS X 10.11.6. https://www.python.org/downloads/ <- install python from here. You want python 3. Trust me.
 
-Type this into your terminal.
+You will also need pip to get the pynetworktables. Installing this was a serious pain, but many stackoverflow searches later brings me to
 
-`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+`sudo python -m ensurepip`
 
-Now you have homebrew.
+Type this in and you should be good to go. (Keep in mind these are OS X instructions though. I don't like Windows, and I'm using a Macbook Pro, so I'm just going to put here the things that work for me. It's build season, I don't have time for cross-platform compatibility. I'm sorry. Maybe in the offseason?)
 
-Use homebrew to install python like this. You want python 3. Trust me.
+If that did not work for you, here ya go! http://stackoverflow.com/questions/17271319/how-to-install-pip-on-mac-os-x
 
-`brew install python3`
+Also, there is google.
 
-This can take some minutes. Patience is good for you.
