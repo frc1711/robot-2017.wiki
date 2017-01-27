@@ -13,3 +13,9 @@ If that did not work for you, here ya go! http://stackoverflow.com/questions/172
 
 Also, there is google.
 
+Then, type this into terminal
+
+`pip3 install pynetworktables`
+
+(Whenever I say 'type', I actually mean copy and paste.)
+
