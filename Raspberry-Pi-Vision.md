@@ -19,3 +19,5 @@ Then, type this into terminal
 
 (Whenever I say 'type', I actually mean copy and paste.)
 
+I am using PyDev to develop. Their instructions are very nice and complete. They are here: http://www.pydev.org/manual_101_root.html
+
