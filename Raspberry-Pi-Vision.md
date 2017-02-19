@@ -21,3 +21,8 @@ Then, type this into terminal
 
 I am using PyDev to develop. Their instructions are very nice and complete. They are here: http://www.pydev.org/manual_101_root.html
 
+##Setting Up OpenCV
+
+Someone wonderful has made this precompiled binary of OpenCV for Pi!
+
+https://github.com/jabelone/OpenCV-for-Pi
