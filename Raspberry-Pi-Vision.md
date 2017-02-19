@@ -28,3 +28,8 @@ Someone wonderful has made this precompiled binary of OpenCV for Pi!
 https://github.com/jabelone/OpenCV-for-Pi
 
 I didn't have any major problems setting this up, but remember to use the command `python3` and `pip3` instead of `python` and `pip` (assuming you're using Python 3, which, again, you really should be).
+
+Excellent! Now you have OpenCV on your Pi! OpenCV can be annoying, and sometimes the documentation is confusing. Most often, the documentation is hard to find. Here is the documentation for OpenCV: http://docs.opencv.org/2.4/modules/refman.html
+
+And here is the Python 3.6 documentation: https://docs.python.org/3/
+
