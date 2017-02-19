@@ -26,3 +26,5 @@ I am using PyDev to develop. Their instructions are very nice and complete. They
 Someone wonderful has made this precompiled binary of OpenCV for Pi!
 
 https://github.com/jabelone/OpenCV-for-Pi
+
+I didn't have any major problems setting this up, but remember to use the command `python3` and `pip3` instead of `python` and `pip` (assuming you're using Python 3, which, again, you really should be).
